@@ -1,6 +1,11 @@
 {
- "updated": 1797532027876,
+ "updated": 1797546347979,
  "news": [
+  {
+   "title": "GamerLegion bid farewell to Snax ",
+   "link": "/news/46275/gamerlegion-bid-farewell-to-snax",
+   "date": 1797465600000
+  },
   {
    "title": "Rostermania tracker: Winter 2026 ",
    "link": "/news/46270/rostermania-tracker-winter-2026",
@@ -54,11 +59,6 @@
   {
    "title": "Event of the Year 2026 - Community Voting ",
    "link": "/news/46267/event-of-the-year-2026-community-voting",
-   "date": 1797379200000
-  },
-  {
-   "title": "Streamer of the Year 2026 - Community Voting ",
-   "link": "/news/46268/streamer-of-the-year-2026-community-voting",
    "date": 1797379200000
   }
  ],
