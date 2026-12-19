@@ -1,6 +1,11 @@
 {
- "updated": 1797664174722,
+ "updated": 1797686123911,
  "news": [
+  {
+   "title": "HLTV Awards 2026 panel: Who votes and how it works ",
+   "link": "/news/46258/hltv-awards-2026-panel-who-votes-and-how-it-works",
+   "date": 1797638400000
+  },
   {
    "title": "Media: Wildcard bench team amid contract renegotiation ",
    "link": "/news/46284/media-wildcard-bench-team-amid-contract-renegotiation",
@@ -55,11 +60,6 @@
    "title": "BLAST to run 2028 Major in Las Vegas ",
    "link": "/news/46272/blast-to-run-2028-major-in-las-vegas",
    "date": 1797552000000
-  },
-  {
-   "title": "GamerLegion bid farewell to Snax ",
-   "link": "/news/46275/gamerlegion-bid-farewell-to-snax",
-   "date": 1797465600000
   }
  ],
  "matches": [],
