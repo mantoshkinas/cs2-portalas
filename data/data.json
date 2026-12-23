@@ -1,10 +1,25 @@
 {
- "updated": 1798044185046,
+ "updated": 1798062088931,
  "news": [
   {
    "title": "Short news: Week 49 ",
    "link": "/news/46302/short-news-week-49",
-   "date": 1797897600000
+   "date": 1797984000000
+  },
+  {
+   "title": "StarLadder announce StarSeries 21 in China ",
+   "link": "/news/46305/starladder-announce-starseries-21-in-china",
+   "date": 1797984000000
+  },
+  {
+   "title": "Top 20 Players of 2026: dem0n (20) ",
+   "link": "/news/46300/top-20-players-of-2026-dem0n-20",
+   "date": 1797984000000
+  },
+  {
+   "title": "0SAMAS departs JiJieHao ",
+   "link": "/news/46303/0samas-departs-jijiehao",
+   "date": 1797984000000
   },
   {
    "title": "Media: n1ssim set for paiN return ",
@@ -45,21 +60,6 @@
    "title": "karrigan interview: Reflecting on Falcons stint, regrets, and future ",
    "link": "/news/46280/karrigan-interview-reflecting-on-falcons-stint-regrets-and-future",
    "date": 1797811200000
-  },
-  {
-   "title": "HooXi departs Astralis ",
-   "link": "/news/46295/hooxi-departs-astralis",
-   "date": 1797811200000
-  },
-  {
-   "title": "HEROIC win DraculaN Season 8 ",
-   "link": "/news/46294/heroic-win-draculan-season-8",
-   "date": 1797811200000
-  },
-  {
-   "title": "FISSURE Playground 5 to take place in China; four 2029 events unveiled ",
-   "link": "/news/46292/fissure-playground-5-to-take-place-in-china-four-2029-events-unveiled",
-   "date": 1797724800000
   }
  ],
  "matches": [],
