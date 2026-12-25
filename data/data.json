@@ -1,6 +1,21 @@
 {
- "updated": 1798213484680,
+ "updated": 1798232319312,
  "news": [
+  {
+   "title": "Short news: Week 49 ",
+   "link": "/news/46302/short-news-week-49",
+   "date": 1798156800000
+  },
+  {
+   "title": "Top 20 players of 2026: Introduction ",
+   "link": "/news/46291/top-20-players-of-2026-introduction",
+   "date": 1798156800000
+  },
+  {
+   "title": "Top 20 players of 2026: xertioN (18) ",
+   "link": "/news/46313/top-20-players-of-2026-xertion-18",
+   "date": 1798156800000
+  },
   {
    "title": "Spirit bench zont1x ",
    "link": "/news/46312/spirit-bench-zont1x",
@@ -32,11 +47,6 @@
    "date": 1798070400000
   },
   {
-   "title": "Short news: Week 49 ",
-   "link": "/news/46302/short-news-week-49",
-   "date": 1797984000000
-  },
-  {
    "title": "StarLadder announce StarSeries 21 in China ",
    "link": "/news/46305/starladder-announce-starseries-21-in-china",
    "date": 1797984000000
@@ -50,16 +60,6 @@
    "title": "0SAMAS departs JiJieHao ",
    "link": "/news/46303/0samas-departs-jijiehao",
    "date": 1797984000000
-  },
-  {
-   "title": "Media: n1ssim set for paiN return ",
-   "link": "/news/46301/media-n1ssim-set-for-pain-return",
-   "date": 1797897600000
-  },
-  {
-   "title": "Media: 9z to complete roster with ivz ",
-   "link": "/news/46299/media-9z-to-complete-roster-with-ivz",
-   "date": 1797897600000
   }
  ],
  "matches": [],
