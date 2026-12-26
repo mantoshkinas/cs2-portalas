@@ -1,15 +1,20 @@
 {
- "updated": 1798293117546,
+ "updated": 1798309889601,
  "news": [
   {
    "title": "Short news: Week 49 ",
    "link": "/news/46302/short-news-week-49",
-   "date": 1798156800000
+   "date": 1798243200000
   },
   {
    "title": "Top 20 players of 2026: Introduction ",
    "link": "/news/46291/top-20-players-of-2026-introduction",
-   "date": 1798156800000
+   "date": 1798243200000
+  },
+  {
+   "title": "Top 20 players of 2026: latto (17) ",
+   "link": "/news/46315/top-20-players-of-2026-latto-17",
+   "date": 1798243200000
   },
   {
    "title": "Top 20 players of 2026: xertioN (18) ",
@@ -54,11 +59,6 @@
   {
    "title": "Top 20 Players of 2026: dem0n (20) ",
    "link": "/news/46300/top-20-players-of-2026-dem0n-20",
-   "date": 1797984000000
-  },
-  {
-   "title": "0SAMAS departs JiJieHao ",
-   "link": "/news/46303/0samas-departs-jijiehao",
    "date": 1797984000000
   }
  ],
