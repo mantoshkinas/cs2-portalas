@@ -1,10 +1,30 @@
 {
- "updated": 1798453952339,
+ "updated": 1798491885648,
  "news": [
+  {
+   "title": "Top 20 players of 2026: NiKo (15) ",
+   "link": "/news/46326/top-20-players-of-2026-niko-15",
+   "date": 1798416000000
+  },
+  {
+   "title": "Short news: Week 50 ",
+   "link": "/news/46325/short-news-week-50",
+   "date": 1798416000000
+  },
   {
    "title": "Short news: Week 49 ",
    "link": "/news/46302/short-news-week-49",
-   "date": 1798329600000
+   "date": 1798416000000
+  },
+  {
+   "title": "HLTV Prospects spotlight: syph0 ",
+   "link": "/news/46317/hltv-prospects-spotlight-syph0",
+   "date": 1798416000000
+  },
+  {
+   "title": "PGL unveils teams invited to PGL Lodz ",
+   "link": "/news/46324/pgl-unveils-teams-invited-to-pgl-lodz",
+   "date": 1798416000000
   },
   {
    "title": "Creator of the Year 2026 - Finalists Voting ",
@@ -40,26 +60,6 @@
    "title": "Top 20 players of 2026: Introduction ",
    "link": "/news/46291/top-20-players-of-2026-introduction",
    "date": 1798329600000
-  },
-  {
-   "title": "Top 20 players of 2026: Wicadia (16) ",
-   "link": "/news/46318/top-20-players-of-2026-wicadia-16",
-   "date": 1798329600000
-  },
-  {
-   "title": "syph0 promoted to main Spirit roster ",
-   "link": "/news/46316/syph0-promoted-to-main-spirit-roster",
-   "date": 1798329600000
-  },
-  {
-   "title": "Top 20 players of 2026: latto (17) ",
-   "link": "/news/46315/top-20-players-of-2026-latto-17",
-   "date": 1798243200000
-  },
-  {
-   "title": "Top 20 players of 2026: xertioN (18) ",
-   "link": "/news/46313/top-20-players-of-2026-xertion-18",
-   "date": 1798156800000
   }
  ],
  "matches": [],
