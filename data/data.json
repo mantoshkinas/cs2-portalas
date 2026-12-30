@@ -1,9 +1,19 @@
 {
- "updated": 1798644638141,
+ "updated": 1798666687458,
  "news": [
+  {
+   "title": "B8 bench alex666 ",
+   "link": "/news/46333/b8-bench-alex666",
+   "date": 1798588800000
+  },
   {
    "title": "Short news: Week 50 ",
    "link": "/news/46325/short-news-week-50",
+   "date": 1798588800000
+  },
+  {
+   "title": "Top 20 players of 2026: makazze (13) ",
+   "link": "/news/46332/top-20-players-of-2026-makazze-13",
    "date": 1798588800000
   },
   {
@@ -50,16 +60,6 @@
    "title": "PGL unveils teams invited to PGL Lodz ",
    "link": "/news/46324/pgl-unveils-teams-invited-to-pgl-lodz",
    "date": 1798416000000
-  },
-  {
-   "title": "Creator of the Year 2026 - Finalists Voting ",
-   "link": "/news/46323/creator-of-the-year-2026-finalists-voting",
-   "date": 1798329600000
-  },
-  {
-   "title": "Event of the Year 2026 - Finalists Voting ",
-   "link": "/news/46321/event-of-the-year-2026-finalists-voting",
-   "date": 1798329600000
   }
  ],
  "matches": [],
