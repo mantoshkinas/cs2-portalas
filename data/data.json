@@ -1,10 +1,15 @@
 {
- "updated": 1798873169428,
+ "updated": 1798899359546,
  "news": [
   {
    "title": "Short news: Week 50 ",
    "link": "/news/46325/short-news-week-50",
-   "date": 1798761600000
+   "date": 1798848000000
+  },
+  {
+   "title": "Luminosity bench AZUWU ",
+   "link": "/news/46343/luminosity-bench-azuwu",
+   "date": 1798848000000
   },
   {
    "title": "splawik departs Wildcard ",
@@ -55,11 +60,6 @@
    "title": "TYLOO confirm z4KR signing ",
    "link": "/news/46334/tyloo-confirm-z4kr-signing",
    "date": 1798675200000
-  },
-  {
-   "title": "B8 bench alex666 ",
-   "link": "/news/46333/b8-bench-alex666",
-   "date": 1798588800000
   }
  ],
  "matches": [],
